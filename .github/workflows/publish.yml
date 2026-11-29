@@ -4,6 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
 permissions:
+  actions: read
   contents: read
   pages: write
   id-token: write
@@ -24,7 +25,7 @@ jobs:
           KVK: ${{ vars.KVK }}
           EMAIL: ${{ vars.EMAIL }}
           NAME_STORY: ${{ vars.NAME_STORY }}
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: docs
       - uses: actions/deploy-pages@v4
