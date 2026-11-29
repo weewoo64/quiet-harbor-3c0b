@@ -1,0 +1,41 @@
+:root {
+  --zenith: #070b24;
+  --sky: #161b51;
+  --dusk: #493877;
+  --moon: #f4ecd5;
+  --soft: #c9c6dc;
+  --dim: #a8a7c6;
+  --line: rgba(244, 236, 213, 0.18);
+}
+* { box-sizing: border-box; }
+html { background: var(--zenith); }
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: linear-gradient(var(--zenith), var(--sky) 55%, var(--dusk)) fixed;
+  color: var(--soft);
+  font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+main, header, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.5rem; }
+header { padding-top: 2rem; display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; }
+header a.name { font-family: "New York", "Iowan Old Style", Georgia, serif; font-size: 1.25rem; color: var(--moon); text-decoration: none; }
+nav a { color: var(--dim); text-decoration: none; margin-left: 1.25rem; }
+nav a:first-child { margin-left: 0; }
+nav a:hover, nav a:focus-visible, a:hover { color: var(--moon); }
+a { color: var(--moon); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--moon); outline-offset: 3px; border-radius: 2px; }
+h1, h2 { font-family: "New York", "Iowan Old Style", Georgia, serif; font-weight: 500; color: var(--moon); line-height: 1.15; }
+h1 { font-size: clamp(2.2rem, 7vw, 3.4rem); margin: 4.5rem 0 1.25rem; }
+h2 { font-size: 1.5rem; margin: 0 0 0.75rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+section { margin-top: 3rem; }
+p { margin: 0 0 1rem; max-width: 38rem; }
+.lead { font-size: 1.2rem; color: var(--moon); }
+.app { display: flex; gap: 1.25rem; align-items: center; }
+.app img { width: 88px; height: 88px; border-radius: 20px; flex: none; }
+.shots { display: flex; gap: 1rem; margin-top: 1.5rem; }
+.shots img { width: calc(50% - 0.5rem); max-width: 15rem; border-radius: 22px; border: 1px solid var(--line); }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.35rem 1.5rem; margin: 0; }
+dt { color: var(--dim); }
+dd { margin: 0; color: var(--moon); }
+footer { padding: 4rem 1.5rem 2.5rem; color: var(--dim); font-size: 0.9rem; }
+@media (max-width: 30rem) { dl { grid-template-columns: 1fr; } dd { margin-bottom: 0.6rem; } }

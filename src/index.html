@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{COMPANY}}</title>
+<meta name="description" content="{{COMPANY}} is a Dutch software company. We make Night Night, an iPhone app that tracks your sleep from the sound of your bedroom.">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="/night-night-icon.png">
+</head>
+<body>
+<header>
+  <a class="name" href="/">{{BRAND}}</a>
+  <nav><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+  <h1>Software that stays out of your way.</h1>
+  <p class="lead">{{COMPANY}} is a Dutch software company. We design and build apps for iPhone, and we keep the data they work with on your own device.</p>
+
+  <section>
+    <h2>Our app</h2>
+    <div class="app">
+      <img src="/night-night-icon.png" alt="Night Night app icon: a nearly full moon in a dark blue sky">
+      <div>
+        <p><a href="/night-night/">Night Night</a> tracks your sleep from the nightstand. It listens to how quiet your bedroom is and gives you a sleep score in the morning, shown as a phase of the moon.</p>
+      </div>
+    </div>
+  </section>
+
+  <!--if:NAME_STORY--><section>
+    <h2>The name</h2>
+    <p>{{NAME_STORY}}</p>
+  </section><!--end-->
+
+  <section>
+    <h2>How we work</h2>
+    <p>We build small, focused apps and finish them properly. No accounts when none are needed, no advertising, and no tracking.</p>
+    <p>Night Night shows what that means in practice. It listens all night, yet it never saves or sends any sound.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <dl>
+      <dt>Company</dt><dd>{{COMPANY}}</dd>
+      <!--if:ADDRESS--><dt>Address</dt><dd>{{ADDRESS}}</dd><!--end-->
+      <!--if:KVK--><dt>Chamber of Commerce (KVK)</dt><dd>{{KVK}}</dd><!--end-->
+      <!--if:EMAIL--><dt>Email</dt><dd><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></dd><!--end-->
+    </dl>
+  </section>
+</main>
+<footer>© {{YEAR}} {{COMPANY}}</footer>
+</body>
+</html>
