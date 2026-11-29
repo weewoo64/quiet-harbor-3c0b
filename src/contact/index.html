@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact, {{BRAND}}</title>
+<meta name="description" content="How to reach {{COMPANY}}.">
+<link rel="stylesheet" href="/styles.css">
+<link rel="icon" href="/night-night-icon.png">
+</head>
+<body>
+<header>
+  <a class="name" href="/">{{BRAND}}</a>
+  <nav><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+</header>
+<main>
+  <h1>Contact</h1>
+  <p class="lead">Questions about {{BRAND}} or Night Night? This is where to reach us.</p>
+  <section>
+    <h2>Company details</h2>
+    <dl>
+      <dt>Company</dt><dd>{{COMPANY}}</dd>
+      <!--if:ADDRESS--><dt>Address</dt><dd>{{ADDRESS}}</dd><!--end-->
+      <!--if:KVK--><dt>Chamber of Commerce (KVK)</dt><dd>{{KVK}}</dd><!--end-->
+      <!--if:EMAIL--><dt>Email</dt><dd><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></dd><!--end-->
+    </dl>
+  </section>
+</main>
+<footer>© {{YEAR}} {{COMPANY}}</footer>
+</body>
+</html>
