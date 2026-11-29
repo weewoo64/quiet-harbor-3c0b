@@ -113,11 +113,12 @@ section > div > p:first-child, section > div > dl:first-child { padding-top: 0.1
 .product { display: grid; grid-template-columns: 1fr auto; gap: 2.5rem; align-items: start; padding: 4.5rem 0 2.5rem; }
 /* The text runs the height of the screens: title at their top, the small print at their foot. */
 .product > div:first-child { display: flex; flex-direction: column; align-self: stretch; padding-bottom: 1rem; }
+.product .icon, .app img { background: #151a4d; }
 .product .icon { width: 72px; height: 72px; border-radius: 16px; display: block; margin-bottom: 1.5rem; border: 1px solid rgba(244, 236, 213, 0.16); box-shadow: 0 10px 28px rgba(3, 5, 20, 0.45); }
 .tag { margin: auto 0 0.4rem; padding-top: 1.5rem; font-size: 0.9rem; letter-spacing: 0.02em; color: var(--dim); }
 .lead + .small { margin-top: 1rem; }
 .shots { display: flex; gap: 1.25rem; align-items: flex-start; }
-.shots img { width: clamp(11.5rem, 20vw, 14rem); height: auto; border-radius: 2rem; border: 1px solid rgba(244, 236, 213, 0.22); box-shadow: 0 30px 60px rgba(3, 5, 20, 0.55); }
+.shots img { width: clamp(11.5rem, 20vw, 14rem); height: auto; background: linear-gradient(#0b0f33, #2a2466 70%, #4a3a7c); border-radius: 2rem; border: 1px solid rgba(244, 236, 213, 0.22); box-shadow: 0 30px 60px rgba(3, 5, 20, 0.55); }
 /* The second screen is cut off mid-scroll, so it fades out instead of ending in a corner. */
 .shots img + img { margin-top: 2rem; border-bottom: 0; border-radius: 2rem 2rem 0 0; box-shadow: none; -webkit-mask-image: linear-gradient(#000 72%, transparent); mask-image: linear-gradient(#000 72%, transparent); }
 
