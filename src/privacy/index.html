@@ -4,41 +4,46 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy, {{BRAND}}</title>
+<title>Privacy policy, {{BRAND}}</title>
 <meta name="description" content="Privacy policy for Night Night and this website.">
-<link rel="stylesheet" href="/styles.css?v=4">
+<link rel="stylesheet" href="/styles.css?v=6">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
-<header style="align-items:center">
-  <a class="name" href="/" style="display:inline-flex;align-items:center;gap:0.55rem"><svg class="mark" width="32" height="16" viewBox="12 40 96 48" aria-hidden="true" style="flex:none"><path d="M26 74a34 34 0 0 1 68 0z" fill="currentColor"/><rect x="12" y="82" width="96" height="6" rx="3" fill="currentColor"/></svg>{{BRAND}}</a>
-  <nav><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+<header>
+  <a class="name" href="/"><svg class="mark" width="32" height="16" viewBox="12 40 96 48" aria-hidden="true"><path d="M26 74a34 34 0 0 1 68 0z" fill="currentColor"/><rect x="12" y="82" width="96" height="6" rx="3" fill="currentColor"/></svg>{{BRAND}}</a>
+  <nav aria-label="Main"><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/" aria-current="page">Privacy</a><a href="/contact/">Contact</a></nav>
 </header>
 <main>
-  <h1>Privacy</h1>
-  <p class="lead">Night Night collects nothing about you. Everything it works out stays on your iPhone.</p>
+  <div class="hero">
+  <h1>Privacy policy</h1>
+  <p class="lead"><span>Night Night collects nothing about you.</span> <span>Everything it measures stays on your iPhone.</span></p>
+  <p class="small">Last updated: {{DATE}}</p>
+  </div>
 
   <section>
     <h2>Night Night</h2>
-    <p><strong>Microphone.</strong> While a night runs, Night Night listens to the room. It turns incoming sound into numbers on your iPhone, such as how loud the room is and whether it hears snoring. It never saves or sends any sound.</p>
+    <div>    <p><strong>Microphone.</strong> While a night runs, Night Night listens to the room. It turns incoming sound into numbers on your iPhone, such as how loud the room is and whether there is snoring. It never saves or sends any sound.</p>
     <p><strong>Motion.</strong> Night Night notices when you pick up your iPhone so it knows you are awake.</p>
     <p><strong>Your nights.</strong> Night Night stores your scores and timelines on your iPhone only. Deleting a night or the app removes them.</p>
     <p><strong>Apple Health.</strong> If you turn it on, Night Night saves each night's time in bed, time asleep and time awake to Apple Health. It reads nothing from Apple Health. Apple's privacy terms cover what Health does with that data.</p>
-    <p><strong>What we receive.</strong> Nothing. Night Night has no accounts, no analytics, no advertising, no tracking and no connection to any server of ours.</p>
+    <p><strong>What we receive.</strong> Nothing. Night Night has no accounts, no analytics, no advertising, no tracking and no connection to any server of ours.</p></div>
   </section>
 
   <section>
     <h2>This website</h2>
-    <p>This website sets no cookies and runs no tracking. Our hosting provider keeps standard server logs, including IP addresses, for security.</p>
+    <div>    <p>This website sets no cookies and runs no tracking. Our hosting provider keeps standard server logs, including IP addresses, for security.</p></div>
   </section>
 
   <section>
     <h2>Contact</h2>
-    <p>Questions about privacy? Reach us through the <a href="/contact/">contact page</a>.</p>
-    <p>Last updated: {{DATE}}.</p>
+    <div>    <p>Questions about privacy? Reach us through the <a href="/contact/">contact page</a>.</p></div>
   </section>
 </main>
-<footer>© {{YEAR}} {{COMPANY}}</footer>
+<footer>
+  <span>© {{YEAR}} {{COMPANY}}</span>
+  <nav aria-label="Footer"><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/" aria-current="page">Privacy</a><a href="/contact/">Contact</a></nav>
+</footer>
 </body>
 </html>

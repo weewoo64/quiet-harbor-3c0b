@@ -6,41 +6,55 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{COMPANY}}</title>
 <meta name="description" content="{{COMPANY}} is a Dutch software company. We make Night Night, an iPhone app that listens from your nightstand and gives you a sleep score in the morning.">
-<link rel="stylesheet" href="/styles.css?v=4">
+<link rel="stylesheet" href="/styles.css?v=6">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
-<header style="align-items:center">
-  <a class="name" href="/" style="display:inline-flex;align-items:center;gap:0.55rem"><svg class="mark" width="32" height="16" viewBox="12 40 96 48" aria-hidden="true" style="flex:none"><path d="M26 74a34 34 0 0 1 68 0z" fill="currentColor"/><rect x="12" y="82" width="96" height="6" rx="3" fill="currentColor"/></svg>{{BRAND}}</a>
-  <nav><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+<header>
+  <a class="name" href="/"><svg class="mark" width="32" height="16" viewBox="12 40 96 48" aria-hidden="true"><path d="M26 74a34 34 0 0 1 68 0z" fill="currentColor"/><rect x="12" y="82" width="96" height="6" rx="3" fill="currentColor"/></svg>{{BRAND}}</a>
+  <nav aria-label="Main"><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
 </header>
 <main>
-  <h1>We build iPhone software.</h1>
-  <p class="lead">{{COMPANY}} is a Dutch software company. We make Night Night, a sleep app that runs entirely on your iPhone.</p>
+  <div class="hero rise">
+    <h1>We build iPhone software.</h1>
+    <p class="lead"><span>{{COMPANY}} is a Dutch software company.</span> <span>We make Night&nbsp;Night, a sleep app that runs entirely on your iPhone.</span></p>
+  </div>
 
-  <section>
+  <section class="ours">
     <h2>Our app</h2>
-    <div class="app">
-      <img src="/night-night-icon.png" alt="Night Night app icon: a nearly full moon in a dark blue sky">
-      <div>
-        <p><a href="/night-night/">Night Night</a> listens from your nightstand overnight and shows your sleep score in the morning as a phase of the moon.</p>
-      </div>
+    <div>
+      <a class="app" href="/night-night/">
+        <img src="/night-night-icon.png" width="84" height="84" alt="Night Night app icon: a nearly full moon in a dark blue sky">
+        <div>
+          <h3>Night Night</h3>
+          <p>Listens from your nightstand and shows last night's sleep as a phase of the moon.</p>
+          <span class="go">See Night Night →</span>
+        </div>
+      </a>
     </div>
   </section>
 
   <!--if:NAME_STORY--><section>
     <h2>The name</h2>
-    <p>{{NAME_STORY}}</p>
+    <div><p>{{NAME_STORY}}</p></div>
   </section><!--end-->
 
   <section>
     <h2>How we work</h2>
-    <p>We keep our apps small and focused, with no accounts, no advertising and no tracking.</p>
-    <p>Night Night shows how that works. It listens all night and never saves or sends any sound.</p>
+    <div>
+      <p>Our apps are small and focused, and your data stays on your phone.</p>
+      <div class="three">
+        <div><h3>No accounts</h3><p>You never sign&nbsp;up for anything.</p></div>
+        <div><h3>No advertising</h3><p>Nothing in our apps tries to sell you anything.</p></div>
+        <div><h3>No tracking</h3><p>We receive nothing about you.</p></div>
+      </div>
+    </div>
   </section>
-
 </main>
-<footer>© {{YEAR}} {{COMPANY}}</footer>
+<footer>
+  <span>© {{YEAR}} {{COMPANY}}</span>
+  <nav aria-label="Footer"><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+</footer>
 </body>
 </html>

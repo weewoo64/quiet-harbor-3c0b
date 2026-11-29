@@ -6,44 +6,44 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Night Night, by {{BRAND}}</title>
 <meta name="description" content="Night Night listens from your nightstand overnight and gives you a sleep score in the morning.">
-<link rel="stylesheet" href="/styles.css?v=4">
+<link rel="stylesheet" href="/styles.css?v=6">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
-<header style="align-items:center">
-  <a class="name" href="/" style="display:inline-flex;align-items:center;gap:0.55rem"><svg class="mark" width="32" height="16" viewBox="12 40 96 48" aria-hidden="true" style="flex:none"><path d="M26 74a34 34 0 0 1 68 0z" fill="currentColor"/><rect x="12" y="82" width="96" height="6" rx="3" fill="currentColor"/></svg>{{BRAND}}</a>
-  <nav><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+<header>
+  <a class="name" href="/"><svg class="mark" width="32" height="16" viewBox="12 40 96 48" aria-hidden="true"><path d="M26 74a34 34 0 0 1 68 0z" fill="currentColor"/><rect x="12" y="82" width="96" height="6" rx="3" fill="currentColor"/></svg>{{BRAND}}</a>
+  <nav aria-label="Main"><a href="/night-night/" aria-current="page">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
 </header>
 <main>
-  <h1>Night Night</h1>
-  <p class="lead">Leave your iPhone plugged in on the nightstand. In the morning you get a sleep score and a timeline of your night.</p>
-  <div class="shots">
-    <img src="/night-night-tonight.png" alt="Night Night's home screen: a nearly full moon above the score 85">
-    <img src="/night-night-report.png" alt="A night's report: the moon's arc from bedtime to morning over the sound in the room">
+  <div class="product">
+    <div>
+      <img class="icon" src="/night-night-icon.png" width="72" height="72" alt="">
+      <h1>Night Night</h1>
+      <p class="lead"><span>Leave your iPhone plugged in on the nightstand.</span> <span>In the morning you get a sleep&nbsp;score and a timeline of your night.</span></p>
+      <p class="tag">For iPhone · iOS 26.1 or later</p>
+      <p class="small">Questions? See the <a href="/support/">support page</a>.</p>
+    </div>
+    <div class="shots">
+      <img src="/night-night-tonight.png" width="804" height="1748" alt="Night Night's home screen: a nearly full moon above the score 85">
+      <img src="/night-night-report.png" width="804" height="1748" alt="A night's report: the moon's arc from bedtime to morning over the sound in the room">
+    </div>
   </div>
 
   <section>
     <h2>The moon is your score</h2>
-    <p>A full moon is 100. Your score combines how long you slept and how unbroken that sleep was, based on published sleep health guidance for adults.</p>
+    <div>    <p>A full moon is 100. Your score combines how long you slept and how unbroken that sleep was, based on published sleep health guidance for adults.</p>
+    <p>Your score is an estimate, not a medical measurement. If you lie awake very still, Night Night may count it as sleep.</p></div>
   </section>
 
   <section>
     <h2>It listens and keeps nothing</h2>
-    <p>Night Night works out your sleep on your iPhone from the sound in the room. It never saves or sends any sound. There are no accounts and no tracking.</p>
-  </section>
-
-  <section>
-    <h2>Good to know</h2>
-    <p>Your score is an estimate, not a medical measurement. If you lie awake very still, Night Night may count it as sleep.</p>
-    <p>Night Night needs iOS 26.1 or later.</p>
-  </section>
-
-  <section>
-    <h2>Support</h2>
-    <p>Read the <a href="/support/">support page</a> for help with starting a night, alarms, Apple Health and your score.</p>
+    <div>    <p>Night Night estimates your sleep on your iPhone from the sound in the room. It never saves or sends any sound. There are no accounts and no tracking.</p></div>
   </section>
 </main>
-<footer>© {{YEAR}} {{COMPANY}}</footer>
+<footer>
+  <span>© {{YEAR}} {{COMPANY}}</span>
+  <nav aria-label="Footer"><a href="/night-night/" aria-current="page">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
+</footer>
 </body>
 </html>
