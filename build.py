@@ -1,9 +1,9 @@
 """Builds the site into docs/. Everything that names the company comes from environment variables,
-so none of it is in the repository: COMPANY, BRAND, DOMAIN, ADDRESS, KVK, EMAIL, NAME_STORY.
+so none of it is in the repository: COMPANY, BRAND, DOMAIN, ADDRESS, KVK, EMAIL.
 Anything that depends on a variable left empty is left out of the pages."""
 import datetime, os, pathlib, re, shutil
 
-KEYS = ["COMPANY", "BRAND", "DOMAIN", "ADDRESS", "KVK", "EMAIL", "NAME_STORY"]
+KEYS = ["COMPANY", "BRAND", "DOMAIN", "ADDRESS", "KVK", "EMAIL"]
 root = pathlib.Path(__file__).parent
 details = {key: os.environ.get(key, "").strip() for key in KEYS}
 today = datetime.date.today()

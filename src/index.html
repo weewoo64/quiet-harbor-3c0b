@@ -4,58 +4,30 @@
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{COMPANY}}</title>
-<meta name="description" content="{{BRAND}} is a small software company making private iPhone apps. Our first app, Night Night, tracks your sleep without anything leaving your iPhone.">
-<link rel="stylesheet" href="/styles.css?v=9">
+<title>{{BRAND}}, maker of Night Night</title>
+<meta name="description" content="{{BRAND}} makes Night Night, a free sleep tracker for iPhone.">
+<link rel="stylesheet" href="/styles.css?v=10">
 <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
 <header>
-  <a class="name" href="/"><svg class="mark" width="32" height="16" viewBox="12 40 96 48" aria-hidden="true"><path d="M26 74a34 34 0 0 1 68 0z" fill="currentColor"/><rect x="12" y="82" width="96" height="6" rx="3" fill="currentColor"/></svg>{{BRAND}}</a>
+  <a class="name" href="/"><svg class="mark" viewBox="12 40 96 48" aria-hidden="true"><path d="M26 74a34 34 0 0 1 68 0z" fill="currentColor"/><rect x="12" y="82" width="96" height="6" rx="3" fill="currentColor"/></svg>{{BRAND}}</a>
   <nav aria-label="Main"><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
 </header>
 <main>
-  <div class="hero rise">
-    <div class="sun" aria-hidden="true"><i class="rays"></i><i class="rays b"></i><i class="wind"></i><i class="wind"></i><i class="wind"></i></div>
-    <h1>Software, from first light.</h1>
-    <p class="lead"><span>{{BRAND}} is a small software company, named after a beginning.</span> <span>Our first app, Night&nbsp;Night, watches over your sleep without anything leaving your iPhone.</span></p>
+<div class="home">
+    <div>
+      <h1>We make Night&nbsp;Night, a sleep tracker for iPhone</h1>
+      <p class="lead">Put your iPhone on the nightstand and it listens while you sleep. In the morning you see how long you slept, when you were awake and a score out of 100.</p>
+      <a class="button" href="/night-night/">More about Night&nbsp;Night</a>
+    </div>
+    <div>
+      <svg class="dial" viewBox="0 0 1100 1080" role="img" aria-label="The moon inside a clock ring that shows a night from 23:47 to 06:52"><circle cx="550" cy="540" r="438" stroke="var(--rule)" stroke-width="3"/><circle cx="550" cy="540" r="438" pathLength="360" stroke="var(--accent)" stroke-width="21" stroke-dasharray="198.5 360" stroke-dashoffset="-5.5" transform="rotate(-90 550 540)"/><circle cx="550" cy="540" r="438" pathLength="360" stroke="var(--lamp)" stroke-width="21" stroke-dasharray="12 360" transform="rotate(-96.5 550 540)"/><circle cx="550" cy="540" r="438" pathLength="360" stroke="var(--lamp)" stroke-width="21" stroke-dasharray="2 360" stroke-dashoffset="-94" transform="rotate(-90 550 540)"/><circle cx="550" cy="540" r="438" pathLength="360" stroke="var(--lamp)" stroke-width="21" stroke-dasharray="2.2 360" stroke-dashoffset="-105" transform="rotate(-90 550 540)"/><circle cx="550" cy="540" r="438" pathLength="360" stroke="var(--lamp)" stroke-width="21" stroke-dasharray="2.8 360" stroke-dashoffset="-144" transform="rotate(-90 550 540)"/><circle cx="550" cy="540" r="438" pathLength="360" stroke="var(--lamp)" stroke-width="21" stroke-dasharray="2.4 360" stroke-dashoffset="-204" transform="rotate(-90 550 540)"/><image href="/moon.webp" x="168" y="158" width="764" height="764"/><text x="550" y="71">12</text><text x="1033" y="554">3</text><text x="550" y="1037">6</text><text x="67" y="554">9</text></svg>
+      <dl class="readings"><div><dt>Time asleep</dt><dd><b>6</b> hr <b>23</b> min</dd></div><div><dt>Sleep score</dt><dd><b>82</b> / 100</dd></div></dl>
+    </div>
   </div>
-
-  <section class="ours">
-    <h2>For the night</h2>
-    <div>
-      <a class="app" href="/night-night/">
-        <img src="/night-night-icon.webp" width="84" height="84" alt="Night Night app icon: a nearly full moon in a dark blue sky">
-        <div>
-          <h3>Night Night</h3>
-          <p>Night Night listens from your nightstand overnight and shows your sleep as a phase of the moon.</p>
-          <span class="go">See Night Night →</span>
-        </div>
-      </a>
-    </div>
-  </section>
-
-  <!--if:NAME_STORY--><section>
-    <h2>Why a sunrise</h2>
-    <div><p>{{NAME_STORY}}</p></div>
-  </section><!--end-->
-
-  <section>
-    <h2>How we work</h2>
-    <div>
-      <p>We build small apps that do one job well. Everything they measure stays on your iPhone, day and night.</p>
-      <div class="three">
-        <div><h3>No accounts</h3><p>You never sign&nbsp;up or log in.</p></div>
-        <div><h3>No ads</h3><p>We never put ads in our apps.</p></div>
-        <div><h3>No tracking</h3><p>We collect no data about you.</p></div>
-      </div>
-    </div>
-  </section>
 </main>
-<footer>
-  <span>© {{YEAR}} {{COMPANY}}</span>
-  <nav aria-label="Footer"><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/contact/">Contact</a></nav>
-</footer>
+<footer>© {{YEAR}} {{COMPANY}}</footer>
 </body>
 </html>

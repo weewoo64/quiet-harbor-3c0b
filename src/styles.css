@@ -1,236 +1,82 @@
+/* The same colours, type and rows as the Night Night app. */
 :root {
-  --zenith: #07090f;
-  --sky: #0e1526;
-  --dusk: #2b3a62;
-  --moon: #f4f3ee;
-  --sun: #ffd07a;
-  --soft: #c9ccd6;
-  --dim: #a9afbe;
-  --night: #aec3e9;
-  --line: rgba(244, 243, 238, 0.14);
-  --card: rgba(244, 243, 238, 0.05);
+  --background: #0a0b0e;
+  --surface: #1b1c20;
+  --ink: #f4f3ee;
+  --secondary: #acaeb5;
+  --accent: #aec3e9;
+  --lamp: #f6b45a;
+  --rule: rgba(255, 255, 255, 0.14);
 }
 * { box-sizing: border-box; }
-html { background: var(--zenith); -webkit-text-size-adjust: 100%; }
-body {
-  margin: 0;
-  position: relative;
-  isolation: isolate;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  background: linear-gradient(var(--zenith), var(--sky) 55%, var(--dusk));
-  color: var(--soft);
-  font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-  -webkit-font-smoothing: antialiased;
-}
-/* A few faint stars, fixed behind the page. */
-body::before {
-  content: "";
-  position: absolute;
-  inset: 0 0 auto;
-  height: 100vh;
-  z-index: -1;
-  pointer-events: none;
-  background-image:
-    radial-gradient(1.2px 1.2px at 12% 18%, rgba(244, 243, 238, 0.7), transparent 100%),
-    radial-gradient(1px 1px at 31% 9%, rgba(244, 243, 238, 0.45), transparent 100%),
-    radial-gradient(1.4px 1.4px at 47% 27%, rgba(244, 243, 238, 0.55), transparent 100%),
-    radial-gradient(1px 1px at 63% 12%, rgba(244, 243, 238, 0.4), transparent 100%),
-    radial-gradient(1.2px 1.2px at 78% 22%, rgba(244, 243, 238, 0.6), transparent 100%),
-    radial-gradient(1px 1px at 91% 8%, rgba(244, 243, 238, 0.45), transparent 100%),
-    radial-gradient(1px 1px at 22% 41%, rgba(244, 243, 238, 0.3), transparent 100%),
-    radial-gradient(1.2px 1.2px at 86% 44%, rgba(244, 243, 238, 0.35), transparent 100%),
-    radial-gradient(1px 1px at 55% 52%, rgba(244, 243, 238, 0.25), transparent 100%),
-    radial-gradient(1px 1px at 6% 61%, rgba(244, 243, 238, 0.25), transparent 100%);
-}
-main, header, footer { width: min(59rem, 100% - 3rem); margin: 0 auto; }
+html { background: var(--background); -webkit-text-size-adjust: 100%; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; color: var(--ink); font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; -webkit-font-smoothing: antialiased; }
+header, main, footer { width: min(60rem, 100% - 3rem); margin: 0 auto; }
 main { flex: 1; }
+main.text { width: min(42rem, 100% - 3rem); }
 
-header { padding-top: 1.75rem; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem 1.5rem; flex-wrap: wrap; }
-.name { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 1.2rem; font-weight: 600; letter-spacing: -0.01em; color: var(--moon); text-decoration: none; }
-.mark { width: 32px; height: 16px; flex: none; color: var(--sun); }
-nav { display: flex; gap: 1.5rem; flex-wrap: wrap; font-size: 0.95rem; }
-nav a { color: var(--dim); text-decoration: none; padding: 0.25rem 0; border-bottom: 1px solid transparent; transition: color 0.15s; }
-nav a:hover, nav a:focus-visible { color: var(--moon); }
-nav a[aria-current] { color: var(--moon); border-bottom-color: var(--moon); }
+header { padding: 1.5rem 0; display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
+.name { display: inline-flex; align-items: center; gap: 0.6rem; font-size: 1.1rem; font-weight: 600; color: var(--ink); text-decoration: none; }
+.mark { width: 28px; height: 14px; color: #ffd07a; }
+/* The app's tab bar. */
+header nav { display: flex; padding: 0.25rem; border-radius: 99px; background: var(--surface); font-size: 0.9rem; font-weight: 500; }
+header nav a { padding: 0.45rem 0.95rem; border-radius: 99px; color: var(--ink); text-decoration: none; }
+header nav a:hover { color: var(--accent); }
+header nav a[aria-current] { background: #2e3036; color: var(--accent); }
 
-a { color: var(--night); text-underline-offset: 3px; text-decoration-thickness: 1px; }
-a:focus-visible { outline: 2px solid var(--moon); outline-offset: 3px; border-radius: 3px; }
-h1, h2, h3 { font-weight: 700; color: var(--moon); margin: 0; }
-h1 { font-size: clamp(2.5rem, 7vw, 4.25rem); line-height: 1.05; letter-spacing: -0.03em; }
-h2 { font-size: 1.3rem; line-height: 1.25; letter-spacing: -0.01em; }
-h3 { font-size: 1.1rem; line-height: 1.3; margin-bottom: 0.3rem; }
-p { margin: 0 0 1rem; max-width: 36rem; text-wrap: pretty; }
-h1, h2, h3 { text-wrap: balance; }
-dd { text-wrap: pretty; }
-p:last-child { margin-bottom: 0; }
-strong { color: var(--moon); font-weight: 600; }
-.ui { color: var(--moon); font-weight: 600; }
-.lead { font-size: clamp(1.1rem, 2vw, 1.25rem); line-height: 1.5; color: var(--soft); max-width: 36rem; margin-top: 1.5rem; }
-.lead span { display: block; text-wrap: balance; }
-/* Beside the disc or the screens the column is too narrow for a sentence a line. */
-.hero.rise .lead, .product .lead { text-wrap: balance; }
-.hero.rise .lead span, .product .lead span { display: inline; }
+a { color: var(--accent); text-underline-offset: 3px; text-decoration-thickness: 1px; }
+a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
+h1 { margin: 0; font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.12; letter-spacing: -0.02em; text-wrap: balance; }
+h2 { margin: 3rem 0 0.75rem; font-size: 1.3rem; line-height: 1.3; }
+p { margin: 0 0 1rem; text-wrap: pretty; }
+.text h1 { margin-top: 2.5rem; }
+.lead { margin-top: 1rem; font-size: 1.15rem; color: var(--secondary); }
+.note { margin-top: 0.75rem; font-size: 0.9rem; color: var(--secondary); }
+.button { display: inline-block; margin-top: 0.75rem; padding: 0.8rem 1.6rem; border-radius: 14px; background: var(--ink); color: var(--background); font-weight: 600; text-decoration: none; }
+.button:hover { background: #fff; }
 
-/* The top of each page. On the home page the logo's rising disc sits on its bottom line. */
-.hero, .product { border-bottom: 1px solid rgba(244, 243, 238, 0.32); }
-.hero { position: relative; padding: 5.5rem 0 4rem; }
-/* Inner pages carry a small disc at the end of the same line. */
-.hero::after {
-  content: "";
-  position: absolute;
-  right: 1.5rem;
-  bottom: 0;
-  width: 4.5rem;
-  aspect-ratio: 2 / 1;
-  border-radius: 999px 999px 0 0;
-  background: radial-gradient(110% 150% at 50% 100%, #fff6cf, #ffd887 45%, #f8a653);
-  box-shadow: 0 -4px 30px rgba(255, 160, 80, 0.4);
-}
-.hero { clip-path: inset(-100vmax -100vmax 0 -100vmax); }
-.hero.rise { padding-bottom: 5.5rem; }
-.hero.rise > :not(.sun) { position: relative; z-index: 1; max-width: 31rem; }
-.hero.rise::after { content: none; }
+/* Home: text beside the app's Tonight screen. */
+.home { display: grid; grid-template-columns: 1fr minmax(0, 25rem); gap: 4rem; align-items: center; padding: 3rem 0 4rem; }
+.dial { display: block; width: 100%; height: auto; }
+.dial text { fill: var(--secondary); font-size: 38px; font-weight: 500; text-anchor: middle; }
+.dial circle { fill: none; }
+.readings { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin: 1rem 0 0; }
+.readings dt { color: var(--secondary); font-size: 0.9rem; }
+.readings dd { margin: 0; font-size: 1.05rem; color: var(--secondary); white-space: nowrap; }
+.readings b { font-size: 2.3rem; font-weight: 500; line-height: 1.2; color: var(--ink); }
 
-/* A section is a title on the left and its text on the right. */
-section { display: grid; grid-template-columns: 16rem 1fr; gap: 0.75rem 3rem; padding: 2.5rem 0; border-top: 1px solid var(--line); }
-.hero + section, .product + section { border-top-color: transparent; }
-section > div > p:first-child, section > div > dl:first-child { padding-top: 0.15rem; }
+/* Night Night: text beside two screens. */
+.app { display: grid; grid-template-columns: 1fr auto; gap: 4rem; align-items: center; padding: 3rem 0 1rem; }
+.icon { display: block; margin-bottom: 1.25rem; border-radius: 16px; }
+.shots { display: flex; gap: 1.25rem; }
+.shots img { width: 14rem; height: auto; border-radius: 2rem; border: 1px solid var(--rule); }
+.body { max-width: 42rem; }
 
-.app { display: flex; gap: 1.5rem; align-items: center; padding: 1.5rem; border: 1px solid var(--line); border-radius: 1.5rem; background: var(--card); color: var(--soft); text-decoration: none; transition: border-color 0.15s, background 0.15s; }
-.app:hover, .app:focus-visible { border-color: rgba(244, 243, 238, 0.4); background: rgba(244, 243, 238, 0.08); }
-.app img { width: 84px; height: 84px; border-radius: 19px; flex: none; border: 1px solid rgba(244, 243, 238, 0.14); }
-.app h3 { font-size: 1.25rem; margin-bottom: 0.35rem; }
-.app p { margin: 0; font-size: 0.98rem; line-height: 1.5; max-width: 32rem; }
-.app .go { display: inline-block; margin-top: 0.65rem; font-weight: 500; color: var(--night); font-size: 0.95rem; }
+/* The app's grouped rows. */
+.rows { margin: 0; padding: 0 1.1rem; border-radius: 1.25rem; background: var(--surface); }
+.rows > * + * { border-top: 1px solid var(--rule); }
+.row { display: flex; justify-content: space-between; gap: 0.25rem 1.5rem; padding: 0.85rem 0; color: var(--ink); text-decoration: none; }
+.row dt { flex: none; }
+.row dd { margin: 0; text-align: right; color: var(--secondary); overflow-wrap: anywhere; }
+summary { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 0.85rem 0; cursor: pointer; list-style: none; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: ""; flex: none; width: 0.5rem; height: 0.5rem; margin-right: 0.2rem; border: solid var(--secondary); border-width: 0 2px 2px 0; transform: rotate(45deg) translate(-2px, -2px); }
+details[open] summary::after { transform: rotate(225deg) translate(-2px, -2px); }
+details p { color: var(--secondary); margin-bottom: 0.9rem; }
+details b, .prose b { color: var(--ink); font-weight: 600; }
+.prose p { color: var(--secondary); }
 
-.three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem 2rem; margin-top: 2rem; padding-top: 1.75rem; border-top: 1px solid var(--line); }
-.three p { font-size: 0.95rem; line-height: 1.5; text-wrap: balance; max-width: 13rem; }
-.ours h2 { padding-top: 1.45rem; }
-
-/* The app's page: text beside two screens. */
-.product { display: grid; grid-template-columns: 1fr auto; gap: 2.5rem; align-items: start; padding: 4.5rem 0 2.5rem; }
-/* The text runs the height of the screens: title at their top, the small print at their foot. */
-.product > div:first-child { display: flex; flex-direction: column; align-self: stretch; padding-bottom: 1rem; }
-.product .icon, .app img { background: #151a4d; }
-.product .icon { width: 72px; height: 72px; border-radius: 16px; display: block; margin-bottom: 1.5rem; border: 1px solid rgba(244, 243, 238, 0.16); box-shadow: 0 10px 28px rgba(3, 5, 20, 0.45); }
-.tag { margin: auto 0 0.4rem; padding-top: 1.5rem; font-size: 0.9rem; letter-spacing: 0.02em; color: var(--dim); }
-.lead + .small { margin-top: 1rem; }
-.shots { display: flex; gap: 1.25rem; align-items: flex-start; }
-.shots img { width: clamp(11.5rem, 20vw, 14rem); height: auto; background: #0a0b0e; border-radius: 2rem; border: 1px solid rgba(244, 243, 238, 0.22); box-shadow: 0 30px 60px rgba(3, 5, 20, 0.55); }
-/* The second screen is cut off mid-scroll, so it fades out instead of ending in a corner. */
-.shots img + img { margin-top: 2rem; border-bottom: 0; border-radius: 2rem 2rem 0 0; box-shadow: none; -webkit-mask-image: linear-gradient(#000 72%, transparent); mask-image: linear-gradient(#000 72%, transparent); }
-
-dl { display: grid; grid-template-columns: 9rem 1fr; margin: 0; }
-dt, dd { margin: 0; padding: 0.85rem 0; border-bottom: 1px solid var(--line); }
-dt { font-size: 0.92rem; line-height: 1.83; padding-top: 0.9rem; color: var(--dim); }
-dd { color: var(--moon); }
-dt:first-of-type { padding-top: 0.05rem; }
-dd:first-of-type { padding-top: 0; }
-dt:last-of-type, dd:last-of-type { border-bottom: 0; padding-bottom: 0; }
-.small { font-size: 0.9rem; color: var(--dim); }
-
-footer { align-items: baseline; margin-top: 1.25rem; padding-top: 1.75rem; padding-bottom: 2.5rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 0.75rem 1.5rem; flex-wrap: wrap; color: var(--dim); font-size: 0.9rem; }
-footer nav { font-size: 0.9rem; }
-footer nav a[aria-current] { border-bottom-color: transparent; color: var(--soft); }
+footer { margin-top: 4rem; padding: 1.5rem 0 2.5rem; border-top: 1px solid var(--rule); color: var(--secondary); font-size: 0.9rem; }
 
 @media (max-width: 56rem) {
-  section { grid-template-columns: 1fr; padding: 2.25rem 0; }
-  .hero { padding: 3.5rem 0 4rem; }
-  .hero.rise { padding-bottom: calc(min(22vw, 10rem) + 4.5rem); }
-  .product { grid-template-columns: 1fr; gap: 2.25rem; padding: 2.75rem 0 1.5rem; }
-  .three { margin-top: 1.5rem; padding-top: 0; border-top: 0; }
-  footer { margin-top: 0.75rem; }
-  .product > div:first-child { display: block; padding-bottom: 0; }
-  .tag { margin-top: 1.25rem; padding-top: 0; }
-  .lead span { display: inline; }
-  .ours h2 { padding-top: 0; }
-  .three p { max-width: none; }
-  .hero:not(.rise)::after { width: 3.5rem; right: 1rem; }
-  section > div > p:first-child, section > div > dl:first-child { padding-top: 0; }
-  .shots { justify-content: center; }
-  .shots img { width: calc(50% - 0.625rem); max-width: 13rem; border-radius: 1.6rem; }
-  .shots img + img { border-radius: 1.6rem 1.6rem 0 0; }
+  .home, .app { grid-template-columns: 1fr; gap: 2.5rem; padding-top: 1.5rem; }
+  .home > :last-child { max-width: 25rem; }
+  .shots img { width: calc(50% - 0.625rem); max-width: 14rem; border-radius: 1.5rem; }
 }
 @media (max-width: 34rem) {
-  header { padding-top: 1.25rem; }
-  .lead, .hero.rise .lead, .product .lead { text-wrap: pretty; }
-  nav { gap: 0 1.1rem; }
-  nav a { padding: 0.6rem 0; }
-  header nav { margin-top: -0.35rem; }
-  header nav a[aria-current] { border-bottom-color: transparent; text-decoration: underline; text-underline-offset: 6px; }
-  footer { flex-direction: column; gap: 0.25rem; }
-  .three { grid-template-columns: 1fr; gap: 1.4rem; }
-  .app { flex-direction: column; align-items: flex-start; gap: 1rem; padding: 1.25rem; }
-  .app img { width: 64px; height: 64px; border-radius: 15px; }
-  dl { grid-template-columns: 1fr; }
-  dt { font-size: 0.85rem; line-height: 1.3; padding: 0.9rem 0 0.3rem; border-bottom: 0; }
-  dt:last-of-type { padding-bottom: 0.3rem; }
-  dd { padding: 0 0 0.9rem; }
-  dd:first-of-type { padding-top: 0; }
-  dt:first-of-type { padding-top: 0; }
-  .shots img + img { margin-top: 1.5rem; }
+  header, main, main.text, footer { width: calc(100% - 2.5rem); }
+  header { padding: 1rem 0; }
+  header nav { width: 100%; justify-content: space-between; }
+  header nav a { padding: 0.45rem 0.8rem; }
+  .text h1 { margin-top: 1.25rem; }
 }
-@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
-
-/* The sun on the home page: a disc on the horizon, a dawn glow, slow rays and rings drifting outward. */
-html, body { overflow-x: clip; }
-.hero.rise { border-bottom-color: rgba(255, 214, 160, 0.5); }
-.sun { position: absolute; right: 0; bottom: 0; width: clamp(16rem, 28vw, 22rem); aspect-ratio: 2 / 1; pointer-events: none; }
-.sun::before {
-  content: "";
-  position: absolute;
-  left: 50%;
-  bottom: 0;
-  width: 320%;
-  height: 230%;
-  transform: translateX(-50%);
-  background:
-    radial-gradient(42% 78% at 50% 100%, rgba(255, 150, 80, 0.36), rgba(226, 96, 110, 0.15) 48%, transparent 76%),
-    radial-gradient(50% 22% at 50% 100%, rgba(255, 176, 112, 0.2), transparent 72%);
-}
-.sun::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: 999px 999px 0 0;
-  background: radial-gradient(110% 150% at 50% 100%, #fff8d6, #ffdc8f 42%, #f9ab58 82%, #f59a4c);
-  box-shadow: 0 -8px 80px rgba(255, 160, 80, 0.38), 0 -2px 22px rgba(255, 208, 136, 0.55), inset 0 2px 10px rgba(255, 244, 200, 0.5);
-  animation: sun-breathe 7s ease-in-out infinite alternate;
-}
-.sun i { position: absolute; left: 50%; bottom: 0; aspect-ratio: 1; border-radius: 50%; }
-.sun .rays {
-  width: 330%;
-  transform: translate(-50%, 50%);
-  background: repeating-conic-gradient(from 0deg,
-    transparent 0deg, rgba(255, 200, 130, 0.17) 3deg, transparent 8deg,
-    transparent 19deg, rgba(255, 170, 110, 0.1) 23deg, transparent 27deg,
-    transparent 41deg, rgba(255, 210, 150, 0.14) 44deg, transparent 52deg, transparent 60deg);
-  -webkit-mask-image: radial-gradient(circle closest-side, transparent 30%, #000 31%, rgba(0, 0, 0, 0.45) 52%, transparent 96%);
-  mask-image: radial-gradient(circle closest-side, transparent 30%, #000 31%, rgba(0, 0, 0, 0.45) 52%, transparent 96%);
-  animation: sun-turn 240s linear infinite;
-}
-.sun .rays.b {
-  width: 260%;
-  background: repeating-conic-gradient(from 11deg,
-    transparent 0deg, rgba(255, 186, 120, 0.12) 5deg, transparent 13deg,
-    transparent 29deg, rgba(255, 214, 160, 0.13) 32deg, transparent 37deg, transparent 45deg);
-  -webkit-mask-image: radial-gradient(circle closest-side, transparent 38%, #000 39%, rgba(0, 0, 0, 0.4) 60%, transparent 96%);
-  mask-image: radial-gradient(circle closest-side, transparent 38%, #000 39%, rgba(0, 0, 0, 0.4) 60%, transparent 96%);
-  animation: sun-turn 170s linear infinite reverse;
-}
-.sun .wind { width: 100%; border: 1px solid rgba(255, 216, 164, 0.5); box-shadow: 0 0 10px rgba(255, 180, 110, 0.28), inset 0 0 10px rgba(255, 180, 110, 0.2); opacity: 0; transform: translate(-50%, 50%); animation: sun-wind 12s linear infinite; }
-.sun .wind:nth-of-type(4) { animation-delay: -4s; }
-.sun .wind:nth-of-type(5) { animation-delay: -8s; }
-@keyframes sun-turn { to { transform: translate(-50%, 50%) rotate(360deg); } }
-@keyframes sun-wind {
-  0% { transform: translate(-50%, 50%) scale(1); opacity: 0; }
-  12% { opacity: 0.55; }
-  100% { transform: translate(-50%, 50%) scale(2.9); opacity: 0; }
-}
-@keyframes sun-breathe {
-  to { box-shadow: 0 -10px 110px rgba(255, 160, 80, 0.5), 0 -2px 30px rgba(255, 208, 136, 0.7), inset 0 2px 10px rgba(255, 244, 200, 0.5); }
-}
-@media (max-width: 56rem) { .sun { right: 50%; transform: translateX(50%); width: 44vw; max-width: 20rem; } }
-@media (prefers-reduced-motion: reduce) { .sun::after, .sun i { animation: none; } }

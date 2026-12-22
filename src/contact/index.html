@@ -5,39 +5,27 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Contact, {{BRAND}}</title>
-<meta name="description" content="Contact {{COMPANY}} with questions about {{BRAND}} or Night Night.">
-<link rel="stylesheet" href="/styles.css?v=9">
+<meta name="description" content="Contact {{COMPANY}} about Night Night.">
+<link rel="stylesheet" href="/styles.css?v=10">
 <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 </head>
 <body>
 <header>
-  <a class="name" href="/"><svg class="mark" width="32" height="16" viewBox="12 40 96 48" aria-hidden="true"><path d="M26 74a34 34 0 0 1 68 0z" fill="currentColor"/><rect x="12" y="82" width="96" height="6" rx="3" fill="currentColor"/></svg>{{BRAND}}</a>
+  <a class="name" href="/"><svg class="mark" viewBox="12 40 96 48" aria-hidden="true"><path d="M26 74a34 34 0 0 1 68 0z" fill="currentColor"/><rect x="12" y="82" width="96" height="6" rx="3" fill="currentColor"/></svg>{{BRAND}}</a>
   <nav aria-label="Main"><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/contact/" aria-current="page">Contact</a></nav>
 </header>
-<main>
-  <div class="hero">
-  <h1>Contact</h1>
-  <p class="lead"><span>Have a question about {{BRAND}} or Night&nbsp;Night?</span> <span>Email is the fastest way to reach us.</span></p>
-  </div>
-  <section>
-    <h2>Company details</h2>
-    <div>    <dl>
-      <!--if:EMAIL--><dt>Email</dt><dd><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></dd><!--end-->
-      <dt>Company</dt><dd>{{COMPANY}}</dd>
-      <!--if:ADDRESS--><dt>Address</dt><dd>{{ADDRESS}}</dd><!--end-->
-      <!--if:KVK--><dt>KVK number</dt><dd>{{KVK}}</dd><!--end-->
-    </dl></div>
-  </section>
-
-  <section>
-    <h2>Help with Night&nbsp;Night</h2>
-    <div><p>Looking for help with the app? Check the <a href="/support/">support page</a> for answers to common questions.</p></div>
-  </section>
+<main class="text">
+<h1>Contact</h1>
+  <p class="lead">For help with Night Night, try the <a href="/support/">support page</a> first. For anything else, email us.</p>
+  <h2>Company details</h2>
+  <dl class="rows">
+    <!--if:EMAIL--><div class="row"><dt>Email</dt><dd><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></dd></div><!--end-->
+    <div class="row"><dt>Company</dt><dd>{{COMPANY}}</dd></div>
+    <!--if:ADDRESS--><div class="row"><dt>Address</dt><dd>{{ADDRESS}}</dd></div><!--end-->
+    <!--if:KVK--><div class="row"><dt>KVK number</dt><dd>{{KVK}}</dd></div><!--end-->
+  </dl>
 </main>
-<footer>
-  <span>© {{YEAR}} {{COMPANY}}</span>
-  <nav aria-label="Footer"><a href="/night-night/">Night Night</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/contact/" aria-current="page">Contact</a></nav>
-</footer>
+<footer>© {{YEAR}} {{COMPANY}}</footer>
 </body>
 </html>

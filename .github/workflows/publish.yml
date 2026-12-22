@@ -24,7 +24,6 @@ jobs:
           ADDRESS: ${{ vars.ADDRESS }}
           KVK: ${{ vars.KVK }}
           EMAIL: ${{ vars.EMAIL }}
-          NAME_STORY: ${{ vars.NAME_STORY }}
       - uses: actions/upload-pages-artifact@v4
         with:
           path: docs
