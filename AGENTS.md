@@ -21,8 +21,9 @@ The company is the dawn; the app is the night.
 - The company's name means a beginning, so its mark is **a sun rising over a horizon**: a gold half disc on a line
   (`--sun`, `#ffd07a`). It is the header logo, the browser icon, the large animated sun on the home page and the small
   disc at the end of the line under each inner page's title.
-- Night Night belongs to **the night and the moon**: the cream moon (`--moon`), the dark sky and the stars. Its score is
-  a phase of the moon. Its moon is never gold, and the company's sun is never cream.
+- Night Night belongs to **the night and the moon**: the pale moon (`--moon`), a near-black sky, the stars and the app's
+  own light blue (`--night`), used for links. Headings use the system sans, like the app. Its score is
+  a phase of the moon. Its moon is never gold, and the company's sun is never pale.
 - The page background runs from night at the top to dusk at the bottom, with the sun on the horizon line between.
 - In text, use the words of the day's cycle where they fit naturally: dawn, first light, sunrise, day, night, moon.
   One image per sentence at most. Plain statements come first; a reader must still learn at once that this is a small
